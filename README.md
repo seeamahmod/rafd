@@ -25,7 +25,7 @@ The zakat calculator takes 2.5% of zakatable wealth minus debts due once it reac
 
 ```bash
 npm install
-npm run dev              # http://localhost:5213
+npm run dev              # http://localhost:5173
 npm run build            # type check, build and pre-render into dist
 npm run optimize:images -- <folder>  # originals to WebP in src/assets/img
 ```
