@@ -1,0 +1,146 @@
+{
+  "couple-planning": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      960,
+      1536
+    ]
+  },
+  "dates-prayer": {
+    "width": 1600,
+    "height": 2133,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "family-gathering": {
+    "width": 1600,
+    "height": 2133,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "family-keys": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      960,
+      1536
+    ]
+  },
+  "gold-necklace": {
+    "width": 1600,
+    "height": 2119,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "hero-aisha": {
+    "width": 1600,
+    "height": 2400,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "house-key": {
+    "width": 1600,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "khalid-promenade": {
+    "width": 1024,
+    "height": 1536,
+    "widths": [
+      480,
+      960,
+      1024
+    ]
+  },
+  "mariam": {
+    "width": 1024,
+    "height": 1536,
+    "widths": [
+      480,
+      960,
+      1024
+    ]
+  },
+  "noura-cafe": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      960,
+      1536
+    ]
+  },
+  "report-desk": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "sharia-review": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      960,
+      1536
+    ]
+  },
+  "team-room": {
+    "width": 1600,
+    "height": 893,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "villa-sunset": {
+    "width": 1600,
+    "height": 2124,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "walk-skyline": {
+    "width": 1600,
+    "height": 2133,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "white-courtyard": {
+    "width": 1600,
+    "height": 1079,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  }
+}
