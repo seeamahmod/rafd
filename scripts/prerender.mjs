@@ -20,7 +20,7 @@ function breadcrumbs(path) {
   parts.forEach((_, i) => {
     const p = "/" + parts.slice(0, i + 1).join("/");
     const meta = pages.find((x) => x.path === p);
-    if (meta) trail.push({ name: meta.title.split(/ [|·] /)[0], path: p });
+    if (meta) trail.push({ name: meta.title.replace(`${site.name} | `, ""), path: p });
   });
   return {
     "@context": "https://schema.org",
