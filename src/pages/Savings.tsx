@@ -80,7 +80,7 @@ export default function Savings() {
         lead="مالك يعمل وأنت تعرف أين. نوزّع ما تحقق فعلاً، لا رقماً مضموناً سلفاً، ونريك الحساب سطراً بسطر."
       />
       <div className="wrap">
-        <Photo name="noura-cafe" alt="امرأة تتابع توزيع أرباحها الشهرية على هاتفها أمام نافذة مطلة على البحر" sizes="(min-width: 1366px) 1320px, 100vw" speed={0.9} position="object-[50%_35%]" className="aspect-[4/3] w-full sm:aspect-[2.4/1]" />
+        <Photo name="noura-cafe" alt="امرأة تتابع توزيع أرباحها الشهرية على هاتفها أمام نافذة مطلة على البحر" sizes="(min-width: 1366px) 1320px, 100vw" speed={0.9} position="object-[50%_12%]" className="aspect-[4/3] w-full sm:aspect-[2.4/1]" />
       </div>
 
       <section aria-labelledby="how-title" className="section-y">

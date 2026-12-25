@@ -80,7 +80,7 @@ export default function HajjSavings() {
   return (
     <>
       <section aria-labelledby="page-title" className="relative flex min-h-[640px] items-end overflow-hidden lg:min-h-[760px]">
-        <Photo name="white-courtyard" alt="ساحة رخامية بيضاء بزخارف زرقاء تمتد نحو مسجد أبيض تحت سماء صافية" sizes="100vw" speed={0.9} priority position="object-[50%_70%]" className="!absolute inset-0 !rounded-none" />
+        <Photo name="white-courtyard" alt="ساحة رخامية بيضاء بزخارف زرقاء تمتد نحو مسجد أبيض تحت سماء صافية" sizes="100vw" speed={0.9} priority position="object-[50%_58%]" className="!absolute inset-0 !rounded-none" />
         <div className="absolute inset-0 bg-linear-to-t from-night via-night/55 to-night/5" />
         <div className="on-dark wrap relative pt-40 pb-14 text-white lg:pb-20">
           <Breadcrumb current="ادخار الحج والعمرة" className="text-white" />
