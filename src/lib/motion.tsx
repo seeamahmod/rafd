@@ -70,7 +70,7 @@ function setupParallax(root: HTMLElement) {
     const img = frame.querySelector<HTMLElement>("[data-parallax-target]") ?? frame.querySelector("img");
     if (!img) return;
     const speed = num(frame.dataset.parallaxImg, 0.94);
-    const travel = () => Math.round((1 - speed) * frame.offsetHeight * 0.8);
+    const travel = () => Math.round((1 - speed) * frame.offsetHeight * 0.2);
     const apply = () => gsap.set(img, { top: -travel(), height: frame.offsetHeight + travel() * 2 });
     apply();
     // A photo that is on screen before any scrolling starts from its resting crop.
