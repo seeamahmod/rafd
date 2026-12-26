@@ -1,4 +1,22 @@
 {
+  "car-dubai": {
+    "width": 1600,
+    "height": 1231,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "car-steering": {
+    "width": 1600,
+    "height": 1000,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
   "couple-planning": {
     "width": 1536,
     "height": 1024,
@@ -44,9 +62,36 @@
       1600
     ]
   },
+  "hands-held": {
+    "width": 1600,
+    "height": 1320,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "hands-together": {
+    "width": 1600,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
   "hero-aisha": {
     "width": 1600,
     "height": 2400,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "hind-lab": {
+    "width": 1600,
+    "height": 1729,
     "widths": [
       480,
       960,
@@ -71,6 +116,15 @@
       1024
     ]
   },
+  "kids-drawing": {
+    "width": 1600,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
   "mariam": {
     "width": 1024,
     "height": 1536,
@@ -78,6 +132,24 @@
       480,
       960,
       1024
+    ]
+  },
+  "mosque-courtyard": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "nabil-workshop": {
+    "width": 1600,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1600
     ]
   },
   "noura-cafe": {
@@ -92,6 +164,33 @@
   "report-desk": {
     "width": 1600,
     "height": 1200,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "saeed-market": {
+    "width": 1600,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "sara-office": {
+    "width": 1600,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1600
+    ]
+  },
+  "school-library": {
+    "width": 1600,
+    "height": 1323,
     "widths": [
       480,
       960,

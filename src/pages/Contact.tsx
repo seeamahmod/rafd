@@ -1,16 +1,22 @@
-import { useState, type FormEvent } from "react";
-import { Link } from "react-router-dom";
+import { useEffect, useState, type FormEvent } from "react";
+import { Link, useLocation } from "react-router-dom";
 import { Breadcrumb } from "../components/Breadcrumb";
 import { Button } from "../components/Button";
 import { Segmented, TextField } from "../components/fields";
 import { CheckOutline18, ClockOutline18, MobileOutline18, ShieldCheckOutline18 } from "../components/icons";
 import { Notice } from "../components/Notice";
 
-type Topic = "account" | "zakat" | "finance" | "security";
+type Topic = "account" | "zakat" | "finance" | "savings" | "hajj" | "car" | "education" | "takaful" | "sadaqah" | "security";
 const topics: { value: Topic; label: string; tip: string; link: { to: string; label: string } }[] = [
   { value: "account", label: "الحسابات", tip: "الرسوم والبطاقات وحسابات الأبناء لها إجابات جاهزة.", link: { to: "/help#accounts", label: "أسئلة الحسابات" } },
   { value: "zakat", label: "الزكاة", tip: "جرّب الحاسبة أولاً، فهي تشرح النصاب والديون.", link: { to: "/zakat", label: "حاسبة الزكاة" } },
   { value: "finance", label: "تمويل المنزل", tip: "احسب القسط بالعقدين قبل أن تكتب إلينا.", link: { to: "/home-finance", label: "حاسبة الأقساط" } },
+  { value: "savings", label: "التوفير", tip: "أداة توزيع الأرباح تريك حصتك من شهر واحد.", link: { to: "/help#savings", label: "أسئلة الادخار والأرباح" } },
+  { value: "hajj", label: "الحج والعمرة", tip: "اكتب التكلفة والموعد في المخطط لترى قسطك.", link: { to: "/hajj-umrah-savings", label: "مخطط الهدف" } },
+  { value: "car", label: "تمويل السيارة", tip: "جهّز ثمن السيارة والدفعة الأولى، فالحاسبة تبدأ منهما.", link: { to: "/car-finance", label: "حاسبة قسط السيارة" } },
+  { value: "education", label: "ادخار التعليم", tip: "يكفي عمر طفلك ورسوم سنة واحدة لتقدير القسط.", link: { to: "/education-savings", label: "مخطط الرسوم" } },
+  { value: "takaful", label: "التكافل العائلي", tip: "قدّر حاجة عائلتك أولاً، ولا تكتب هنا أي معلومة صحية.", link: { to: "/family-takaful", label: "مقدّر الحاجة" } },
+  { value: "sadaqah", label: "صدقة العائلة", tip: "اقرأ الفرق بين الصدقة والزكاة قبل أن تختار الباب.", link: { to: "/family-sadaqah", label: "صندوق العائلة" } },
   { value: "security", label: "أمر أمني", tip: "إن شاركت رمزاً أو كلمة مرور فابدأ بخطوات الطوارئ.", link: { to: "/security#urgent", label: "ماذا أفعل الآن" } },
 ];
 
@@ -28,6 +34,14 @@ export default function Contact() {
   const [message, setMessage] = useState("");
   const [errors, setErrors] = useState<{ name?: string; message?: string }>({});
   const [done, setDone] = useState(false);
+  const { search } = useLocation();
+
+  // Product pages arrive with ?topic=car.
+  useEffect(() => {
+    const wanted = topics.find((t) => t.value === new URLSearchParams(search).get("topic"));
+    if (wanted) setTopic(wanted.value);
+  }, [search]);
+
   const active = topics.find((t) => t.value === topic)!;
 
   const submit = (e: FormEvent) => {

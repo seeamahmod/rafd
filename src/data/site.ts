@@ -9,8 +9,13 @@ export const mainNav: LinkItem[] = [
 
 /** Shown only in the full-screen menu, under the main links. */
 export const menuExtra: LinkItem[] = [
+  { label: "كل المنتجات", to: "/products" },
   { label: "التوفير بالمضاربة", to: "/savings" },
   { label: "ادخار الحج والعمرة", to: "/hajj-umrah-savings" },
+  { label: "تمويل السيارة", to: "/car-finance" },
+  { label: "ادخار التعليم", to: "/education-savings" },
+  { label: "التكافل العائلي", to: "/family-takaful" },
+  { label: "صدقة العائلة", to: "/family-sadaqah" },
   { label: "الباقات", to: "/plans" },
   { label: "الهيئة الشرعية", to: "/sharia-board" },
   { label: "قصص العملاء", to: "/stories" },
@@ -48,6 +53,7 @@ export const footerColumns: { title: string; links: LinkItem[] }[] = [
 ];
 
 export const footerMore: LinkItem[] = [
+  { label: "كل المنتجات", to: "/products" },
   { label: "التوفير بالمضاربة", to: "/savings" },
   { label: "الباقات", to: "/plans" },
   { label: "قصص العملاء", to: "/stories" },

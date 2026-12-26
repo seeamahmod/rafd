@@ -35,5 +35,18 @@ export function mudarabaShare({ balance, poolReturn, customerShare }: { balance:
   return { poolProfit, customer, bank: poolProfit - customer };
 }
 
+/** Study fees from the first year to the last, and the monthly saving that covers them by the first day. */
+export function educationPlan({ age, startAge, yearlyFee, years, saved }: { age: number; startAge: number; yearlyFee: number; years: number; saved: number }) {
+  const months = Math.max(1, (startAge - age) * 12);
+  const total = yearlyFee * years;
+  return { months, total, missing: Math.max(0, total - saved), monthly: monthlySaving(total, saved, months) };
+}
+
+/** What a family would need if one income stopped: living costs and debts, minus what is already put aside. */
+export function takafulNeed({ monthlyCosts, years, debts, savings }: { monthlyCosts: number; years: number; debts: number; savings: number }) {
+  const living = monthlyCosts * 12 * years;
+  return { living, need: Math.max(0, living + debts - savings) };
+}
+
 /** Monthly saving needed to reach a goal, rounded up to a whole dirham. */
 export const monthlySaving = (target: number, saved: number, months: number) => Math.ceil(Math.max(0, target - saved) / Math.max(1, months));

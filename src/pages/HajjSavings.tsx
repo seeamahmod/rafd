@@ -4,6 +4,7 @@ import { Button, TextLink } from "../components/Button";
 import { MoneyField, RangeField, Segmented } from "../components/fields";
 import { BellOutline18, CoinsOutline18, MosqueOutline24, UsersOutline18 } from "../components/icons";
 import { Photo } from "../components/Img";
+import { OtherProducts } from "../components/OtherProducts";
 import { RollingAmount } from "../components/RollingAmount";
 import { SectionHead } from "../components/SectionHead";
 import { monthlySaving } from "../lib/finance";
@@ -125,6 +126,7 @@ export default function HajjSavings() {
           </div>
         </div>
       </section>
+      <OtherProducts after="/hajj-umrah-savings" />
     </>
   );
 }

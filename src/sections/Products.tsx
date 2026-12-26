@@ -1,33 +1,29 @@
-import { TextLink } from "../components/Button";
-import { Photo } from "../components/Img";
+import { ProductCard } from "../components/ProductCard";
+import { RailArrows, useRail } from "../components/Rail";
 import { Rule } from "../components/Rule";
-import { products } from "../data/home";
+import { products } from "../data/products";
 
 export function Products() {
+  const { ref, edge, move } = useRail<HTMLUListElement>();
   return (
     <section data-section="02" aria-labelledby="products-title" className="section-y">
       <div className="wrap">
         <Rule>01 / منتجاتنا</Rule>
-        <h2 id="products-title" data-split className="type-h2 mt-8 max-w-[900px]">
-          منتجات مصرفية خالية من الربا، مصممة للعائلات
-        </h2>
-        <ul data-stagger className="mt-12 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:mt-16 lg:grid-cols-3">
-          {/* On tablets the third card fills its own row, photo beside text. */}
+        <div className="mt-8 flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+          <h2 id="products-title" data-split className="type-h2 w-full max-w-[900px]">
+            منتجات مصرفية خالية من الربا، مصممة للعائلات
+          </h2>
+          <RailArrows label="تصفّح المنتجات" previous="المنتجات السابقة" next="المنتجات التالية" atStart={edge.start} atEnd={edge.end} onMove={move} className="shrink-0 sm:mb-3" />
+        </div>
+        {/* Below the desktop layout the row runs to the screen edge, so the next card peeks in. */}
+        <ul
+          ref={ref}
+          data-stagger
+          className="-mx-5 mt-12 -mb-2 flex snap-x snap-mandatory scroll-px-5 gap-6 overflow-x-auto px-5 pb-2 [scrollbar-width:none] md:-mx-8 md:scroll-px-8 md:px-8 lg:mx-0 lg:mt-16 lg:scroll-px-0 lg:px-0"
+        >
           {products.map((p) => (
-            <li key={p.to} className="group sm:max-lg:last:col-span-2">
-              <article className="flex h-full flex-col sm:max-lg:group-last:grid sm:max-lg:group-last:grid-cols-2 sm:max-lg:group-last:items-center sm:max-lg:group-last:gap-6">
-                <Photo name={p.image} alt={p.alt} sizes="(min-width: 1024px) 424px, (min-width: 768px) 50vw, 100vw" className="aspect-[4/3] w-full" />
-                <div className="flex flex-col items-start">
-                  <p className="mt-5 text-sm font-semibold leading-normal text-iris">{p.label}</p>
-                  <h3 className="type-h3 mt-5 lg:text-2xl desk:text-[28px]">{p.title}</h3>
-                  <p className="mt-5 text-slate">{p.text}</p>
-                  <div className="mt-4">
-                    <TextLink to={p.to} label={`اعرف المزيد عن ${p.label}`}>
-                      اعرف المزيد
-                    </TextLink>
-                  </div>
-                </div>
-              </article>
+            <li key={p.to} className="w-[84%] shrink-0 snap-start sm:w-[46%] lg:w-[calc((100%-48px)/3)]">
+              <ProductCard product={p} sizes="(min-width: 1024px) 430px, (min-width: 640px) 60vw, 100vw" />
             </li>
           ))}
         </ul>

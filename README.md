@@ -15,7 +15,9 @@ Arabic, right-to-left website for Rafd (رفد), a concept digital Islamic famil
 
 ## Pages
 
-`/` · `/accounts` · `/savings` · `/hajj-umrah-savings` · `/home-finance` · `/zakat` · `/plans` · `/sharia-board` · `/stories` · `/stories/:slug` · `/guides` · `/guides/:slug` · `/help` · `/about` · `/contact` · `/careers` · `/security` · `/open-account` · `/login` · `/complaints` · `/privacy` · `/terms`
+`/` · `/accounts` · `/savings` · `/hajj-umrah-savings` · `/home-finance` · `/products` · `/car-finance` · `/education-savings` · `/family-takaful` · `/family-sadaqah` · `/zakat` · `/plans` · `/sharia-board` · `/stories` · `/stories/:slug` · `/guides` · `/guides/:slug` · `/help` · `/about` · `/contact` · `/careers` · `/security` · `/open-account` · `/login` · `/complaints` · `/privacy` · `/terms`
+
+There are eight family products, eight customer stories and eight guides. Products and stories sit in swipeable rows on the home page.
 
 Every page is pre-rendered to static HTML. Calculators run in the browser and forms are demos: nothing is sent or stored.
 
@@ -27,7 +29,7 @@ The zakat calculator takes 2.5% of zakatable wealth minus debts due once it reac
 npm install
 npm run dev              # http://localhost:5173
 npm run build            # type check, build and pre-render into dist
-npm run optimize:images -- <folder>  # originals to WebP in src/assets/img
+npm run optimize:images -- <folder>  # new originals to WebP in src/assets/img
 ```
 
 ## License

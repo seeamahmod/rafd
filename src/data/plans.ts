@@ -48,12 +48,16 @@ export const comparison: { group: string; rows: { label: string; cells: [Cell, C
       { label: "حساب مضاربة بأرباح شهرية", cells: [false, true, true] },
       { label: "أهداف الحج والعمرة", cells: [false, true, true] },
       { label: "حسابات الأبناء", cells: [false, "حتى 5", "حتى 5"] },
+      { label: "هدف تعليم الأبناء", cells: [false, true, true] },
+      { label: "صندوق صدقة العائلة", cells: [false, true, true] },
     ],
   },
   {
-    group: "المنزل والاستثمار",
+    group: "المنزل والسيارة والاستثمار",
     rows: [
       { label: "طلب تمويل عقاري", cells: [true, true, true] },
+      { label: "طلب تمويل سيارة بالمرابحة", cells: [true, true, true] },
+      { label: "الاشتراك في التكافل العائلي", cells: [false, true, true] },
       { label: "مستشار تمويل مخصص", cells: [false, false, true] },
       { label: "صكوك ومحافظ استثمار حلال", cells: [false, false, true] },
     ],

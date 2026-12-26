@@ -7,7 +7,7 @@ import { PageIntro } from "../components/PageIntro";
 import { helpTopics } from "../data/help";
 import { matches } from "../lib/search";
 
-const popular = ["بطاقة", "أرباح", "سعر الذهب", "الدفعة الأولى", "رمز التحقق"];
+const popular = ["بطاقة", "أرباح", "سعر الذهب", "الدفعة الأولى", "سيارة", "رمز التحقق"];
 const countLabel = (n: number) => (n === 1 ? "إجابة واحدة" : n === 2 ? "إجابتان" : n <= 10 ? `${n} إجابات` : `${n} إجابة`);
 
 export default function Help() {

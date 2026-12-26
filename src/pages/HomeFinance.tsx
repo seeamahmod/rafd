@@ -4,6 +4,7 @@ import { TextLink } from "../components/Button";
 import { MoneyField, RangeField, Segmented } from "../components/fields";
 import { CheckOutline18 } from "../components/icons";
 import { Photo } from "../components/Img";
+import { OtherProducts } from "../components/OtherProducts";
 import { RollingAmount } from "../components/RollingAmount";
 import { SectionHead } from "../components/SectionHead";
 import { Steps } from "../components/Steps";
@@ -212,6 +213,7 @@ export default function HomeFinance() {
           </div>
         </div>
       </section>
+      <OtherProducts after="/home-finance" />
     </>
   );
 }

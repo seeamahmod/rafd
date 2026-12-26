@@ -14,7 +14,7 @@ export default function Stories() {
           قصص عائلات رتّبت مالها على مهل
         </h1>
         <p data-reveal className="type-lead mt-6 max-w-[600px]">
-          أربع حكايات عن قرارات صغيرة: تحويل ثابت، وعقد مقروء، وهدف مشترك، وعلبة صدقة لا تُغلق.
+          ثماني حكايات عن قرارات صغيرة: تحويل ثابت، وعقد مقروء، وهدف مشترك، وعلبة صدقة لا تُغلق.
         </p>
         <IllustrativeNote className="mt-4" />
       </section>

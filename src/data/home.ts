@@ -12,34 +12,7 @@ export const hero = {
 /** Figures on the floating savings card. */
 export const savingsCard = { balance: 84250, profit: 312, saved: 14600, goal: 22000 };
 
-export const products: { label: string; title: string; text: string; image: ImageName; alt: string; to: string }[] = [
-  {
-    label: "التوفير",
-    title: "توفير بالمضاربة وأرباح شهرية",
-    text: "تُستثمر مدخراتك في أصول متوافقة مع الشريعة، وتُوزَّع عليك الأرباح الفعلية كل شهر دون فائدة ثابتة.",
-    image: "noura-cafe",
-    alt: "امرأة تتابع مدخراتها على هاتفها في مقهى مطل على كورنيش أبوظبي",
-    to: "/savings",
-  },
-  {
-    label: "التمويل العقاري",
-    title: "تمويل منزلك بالمرابحة",
-    text: "نشتري المنزل الذي تختاره ثم نبيعه لك بهامش ربح معلوم مسبقاً، بأقساط ثابتة طوال مدة التمويل.",
-    image: "family-keys",
-    alt: "عائلة إماراتية تحمل مفاتيح منزلها الجديد أمام الباب",
-    to: "/home-finance",
-  },
-  {
-    label: "الحج والعمرة",
-    title: "ادّخر لرحلتك المباركة",
-    text: "خطة ادخار شهرية تتابع تقدّمك نحو الحج أو العمرة، مع تذكير لطيف عند كل خطوة.",
-    image: "couple-planning",
-    alt: "زوجان يخططان لرحلة العمرة على جهاز لوحي في منزلهما",
-    to: "/hajj-umrah-savings",
-  },
-];
-
-export const homeStories: { slug: string; quote: string; name: string; role: string; image: ImageName; alt: string }[] = [
+export const homeStories: { slug: string; quote: string; name: string; role: string; image: ImageName; alt: string; position?: string }[] = [
   {
     slug: "mariam-al-suwaidi",
     quote: "لأول مرة أشعر أن مدخراتي تنمو بطريقة تطمئن لها نفسي. الأرباح واضحة كل شهر، والزكاة تُحسب لي تلقائياً.",
@@ -63,6 +36,51 @@ export const homeStories: { slug: string; quote: string; name: string; role: str
     role: "مهندس برمجيات، دبي · عميل منذ 2024",
     image: "khalid-promenade",
     alt: "خالد المنصوري على ممشى دبي عند الغروب",
+  },
+  {
+    slug: "aisha-al-muhairi",
+    quote: "لم أعلّمها أن المال كثير أو قليل. علّمتها أن له أبواباً، وأن باب الصدقة لا يُغلق.",
+    name: "عائشة المهيري",
+    role: "أم لطفلة، دبي · عميلة منذ 2025",
+    image: "hero-aisha",
+    alt: "عائشة المهيري وابنتها تنظران معاً إلى الهاتف",
+    position: "object-[50%_28%]",
+  },
+  {
+    slug: "saeed-al-kaabi",
+    quote: "لا أختار لأحفادي ما يدرسون، لكنني أبدأ اليوم حتى لا يختار المال بدلاً عنهم.",
+    name: "سعيد الكعبي",
+    role: "متقاعد، العين · عميل منذ 2024",
+    image: "saeed-market",
+    alt: "سعيد الكعبي يبتسم في سوق شعبي بالعين",
+    position: "object-[50%_40%]",
+  },
+  {
+    slug: "hind-al-zaabi",
+    quote: "سألت عن الثمن قبل اللون. رأيت التكلفة والربح في سطرين، وعرفت آخر قسط يوم وقّعت.",
+    name: "هند الزعابي",
+    role: "باحثة مختبر، الشارقة · عميلة منذ 2025",
+    image: "hind-lab",
+    alt: "هند الزعابي بمعطف المختبر أمام أجهزة القياس",
+    position: "object-[45%_40%]",
+  },
+  {
+    slug: "nabil-haddad",
+    quote: "رزقي من يدي، وكنت أخاف على بيتي إن توقفت. الآن أعرف من يقف معنا، وبأي شرط.",
+    name: "نبيل حداد",
+    role: "مصمم أثاث، عجمان · عميل منذ 2025",
+    image: "nabil-workshop",
+    alt: "نبيل حداد يستند إلى طاولة العمل في مرسمه",
+    position: "object-[54%_40%]",
+  },
+  {
+    slug: "sara-idris",
+    quote: "كنا نتصدق متفرقين وننسى. صار لنا صندوق واحد، ونختار معاً أين يذهب كل شهر.",
+    name: "سارة إدريس",
+    role: "أخصائية موارد بشرية، رأس الخيمة · عميلة منذ 2024",
+    image: "sara-office",
+    alt: "سارة إدريس تبتسم لزملائها حول طاولة المكتب",
+    position: "object-[62%_40%]",
   },
 ];
 

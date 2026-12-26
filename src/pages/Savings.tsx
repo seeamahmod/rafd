@@ -3,6 +3,7 @@ import { TextLink } from "../components/Button";
 import { MoneyField, RangeField } from "../components/fields";
 import { Photo } from "../components/Img";
 import { Notice } from "../components/Notice";
+import { OtherProducts } from "../components/OtherProducts";
 import { PageIntro } from "../components/PageIntro";
 import { RollingAmount } from "../components/RollingAmount";
 import { SectionHead } from "../components/SectionHead";
@@ -145,6 +146,7 @@ export default function Savings() {
           </div>
         </div>
       </section>
+      <OtherProducts after="/savings" />
     </>
   );
 }
